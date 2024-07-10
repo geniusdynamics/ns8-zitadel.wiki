@@ -1,3 +1,4 @@
+```yaml
 Log:
   Level: info # ZITADEL_LOG_LEVEL
   Formatter:
@@ -1443,3 +1444,4 @@ InitProjections:
   RetryFailedAfter: 100ms # ZITADEL_INITPROJECTIONS_RETRYFAILEDAFTER
   MaxFailureCount: 2 # ZITADEL_INITPROJECTIONS_MAXFAILURECOUNT
   BulkLimit: 1000 # ZITADEL_INITPROJECTIONS_BULKLIMIT
+```
